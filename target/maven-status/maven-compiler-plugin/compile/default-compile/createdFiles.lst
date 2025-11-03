@@ -1,0 +1,8 @@
+com/sematec/mapstruct/mapper/CommerceMapper.class
+com/sematec/mapstruct/model/Commerce.class
+com/sematec/mapstruct/service/CommerceService.class
+com/sematec/mapstruct/dto/CommerceDto.class
+com/sematec/mapstruct/SpringMapstructDemoApplication.class
+com/sematec/mapstruct/controller/CommerceController.class
+com/sematec/mapstruct/repository/CommerceRepository.class
+com/sematec/mapstruct/mapper/CommerceMapperImpl.class

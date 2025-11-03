@@ -1,0 +1,7 @@
+/Users/mac/Desktop/java-projects/spring-mapstruct-demo/src/main/java/com/sematec/mapstruct/SpringMapstructDemoApplication.java
+/Users/mac/Desktop/java-projects/spring-mapstruct-demo/src/main/java/com/sematec/mapstruct/controller/CommerceController.java
+/Users/mac/Desktop/java-projects/spring-mapstruct-demo/src/main/java/com/sematec/mapstruct/dto/CommerceDto.java
+/Users/mac/Desktop/java-projects/spring-mapstruct-demo/src/main/java/com/sematec/mapstruct/mapper/CommerceMapper.java
+/Users/mac/Desktop/java-projects/spring-mapstruct-demo/src/main/java/com/sematec/mapstruct/model/Commerce.java
+/Users/mac/Desktop/java-projects/spring-mapstruct-demo/src/main/java/com/sematec/mapstruct/repository/CommerceRepository.java
+/Users/mac/Desktop/java-projects/spring-mapstruct-demo/src/main/java/com/sematec/mapstruct/service/CommerceService.java
